@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   width="3840"
+   height="2160"
+   viewBox="0 0 3840 2160"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="harmony.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.20992233"
+     inkscape:cx="1741.1202"
+     inkscape:cy="766.95035"
+     inkscape:window-width="1858"
+     inkscape:window-height="958"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#eff1f5;fill-rule:evenodd;stroke-width:1.73333;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.8;paint-order:stroke markers fill;fill-opacity:1"
+       id="rect1"
+       width="3840"
+       height="2160"
+       x="0"
+       y="0"
+       inkscape:label="BG" />
+    <g
+       id="g7"
+       inkscape:label="Curves"
+       transform="translate(0,-39.999993)">
+      <path
+         style="display:inline;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#8839ef;stroke-width:6.66667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="m 0,1320 c 0,0 1920,404.2105 1920,0 0,-404.21053 1920,0 1920,0"
+         id="path7"
+         inkscape:label="Curve 6"
+         sodipodi:nodetypes="czc" />
+      <path
+         style="display:inline;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#1e66f5;stroke-width:6.66667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="m 0,1240 c 0,0 1920,404.2105 1920,0 0,-404.21053 1920,0 1920,0"
+         id="path6"
+         inkscape:label="Curve 5"
+         sodipodi:nodetypes="czc" />
+      <path
+         style="display:inline;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#40a02b;stroke-width:6.66667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="m 0,1160 c 0,0 1920,404.2105 1920,0 0,-404.21053 1920,0 1920,0"
+         id="path5"
+         inkscape:label="Curve 4"
+         sodipodi:nodetypes="czc" />
+      <path
+         style="display:inline;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#df8e1d;stroke-width:6.66667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="m 0,1080 c 0,0 1920,404.2105 1920,0 0,-404.21053 1920,0 1920,0"
+         id="path4"
+         inkscape:label="Curve 3"
+         sodipodi:nodetypes="czc" />
+      <path
+         style="display:inline;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#fe640b;stroke-width:6.66667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="m 0,1000 c 0,0 1920,404.2105 1920,0 0,-404.21053 1920,0 1920,0"
+         id="path2"
+         inkscape:label="Curve 2"
+         sodipodi:nodetypes="czc" />
+      <path
+         style="display:inline;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#d20f39;stroke-width:6.66667;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.8;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         d="m 0,920 c 0,0 1920,404.2105 1920,0 0,-404.21053 1920,0 1920,0"
+         id="path3"
+         inkscape:label="Curve 1"
+         sodipodi:nodetypes="czc" />
+    </g>
+  </g>
+</svg>
