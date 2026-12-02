@@ -4,7 +4,8 @@
 </p>
 <p align="center">
     <a href="https://github.com/misperception/catppuccin-wallpapers/blob/master/LICENSE">
-        <img src="https://img.shields.io/badge/LICENSE-GPL--3.0-%?labelColor=313244&color=89b4fa&style=for-the-badge">
+        <img src="https://img.shields.io/badge/%25-GPL--3.0-%25?style=for-the-badge&label=LICENSE&labelColor=%23313244&color=%23cba6f7
+        ">
     </a>
 </p>
 <p align="center">
