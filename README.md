@@ -4,8 +4,7 @@
 </p>
 <p align="center">
     <a href="https://github.com/misperception/catppuccin-wallpapers/blob/master/LICENSE">
-        <img src="https://img.shields.io/badge/%25-GPL--3.0-%25?style=for-the-badge&label=LICENSE&labelColor=%23313244&color=%23cba6f7
-        ">
+        <img src="https://img.shields.io/badge/%25-GPL--3.0-%25?style=for-the-badge&label=LICENSE&labelColor=%23313244&color=%23cba6f7">
     </a>
 </p>
 <p align="center">
@@ -87,3 +86,7 @@ These wallpapers are licensed under the [GPL-3.0-or-later license](https://spdx.
 
 The Catppuccin Project is licensed under the [MIT license](https://spdx.org/licenses/MIT.html).
 
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" />
+</p>
